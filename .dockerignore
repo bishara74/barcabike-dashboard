@@ -1,0 +1,9 @@
+venv/
+
+__pycache__/
+*.pyc
+
+.vscode/
+
+# Ignore processed data, it will be generated *inside* the container
+processed_data/

@@ -1,0 +1,8 @@
+polars
+pandas
+
+solara
+plotly
+anywidget
+
+pytest
